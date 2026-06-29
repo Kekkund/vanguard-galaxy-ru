@@ -1,0 +1,811 @@
+﻿@DebugAutoScroll=@DebugAutoScroll
+New Game=Новая игра
+Enter text...=Введите текст...
+Load Game=Загрузить игру
+Exit to Desktop=Выход на рабочий стол
+Options=Параметры
+v0.8.0.15=v0.8.0.15
+Submit your callsign and favorite faction.\nYou'll appear as an NPC captain in every player's game.=Отправьте свой позывной и любимую фракцию.\nВы будете выступать в роли капитана NPC в игре каждого игрока.
+Become part of the Galaxy... forever!=Станьте частью Галактики... навсегда!
+Support on Steam=Поддержка в Steam
+Dock=Док
+<color\=#BFBFBF> - Corsair Syndicate destroyed: 15/500</color>\n\n=<color\=#BFBFBF> - Синдикат Корсаров уничтожен: 15/500</color>\n\n
+Assignment: Leaderboard=Задание: Таблица лидеров
+Settings=Настройки
+Save Game=Сохранить игру
+Quan-54 - Tower Axiom=Цюань-54 - Аксиома Башни
+Undock=Отстыковать
+Tower Axiom <size\=12><color\=#42D142>(Stellar Industries)</color></size>=Аксиома Башни <size\=12><color\=#42D142>(Стеллар Индастриз)</color></size>
+Home Station=Домашняя станция
+@Missing=@Отсутствующий
+Inventory [I]=Инвентарь [I]
+Chisel Mk I <size\=12><color\=#7D87BF>Skiff</color></size>=Долото Мк I <size\=12><color\=#7D87BF>Скиф</color></size>
+Camina Vance=Камина Вэнс
+Equipment=Оборудование
+Cargo=Груз
+Materials=Материалы
+Search=Поиск
+Search for items in this inventory. Currently supported are <color\=#FFD100>Name</color>, <color\=#FFD100>Rarity</color>, <color\=#FFD100>Category</color>, <color\=#FFD100>Aspects</color>, <color\=#FFD100>Stats</color>. \\n\\nFor equipment: use <color\=#FFD100>Equipment</color> to show all equipment, or filter by <color\=#FFD100>Slot</color> (e.g. Hardpoint, Module), <color\=#FFD100>Size</color> (e.g. Small, Medium, Large), <color\=#FFD100>Crafted</color>, or <color\=#FFD100>Workshopped</color>.\\n\\nUse <color\=#FFD100><, >, \=</color> to compare with item <color\=#FFD100>level</color>. Example: <color\=#FFD100>>10</color> shows all items with level greater then <color\=#FFD100>10</color>.\\n\\nUse <color\=#FFD100>noaspect</color> or <color\=#FFD100>aspect</color> to filter items without or with aspects.\\n\\nTo narrow the search separate different terms by whitespace.=Найдите предметы в этом инвентаре.\nВ настоящее время поддерживаются <color\=#FFD100>Имя</color>, <color\=#FFD100>Редкость</color>, <color\=#FFD100>Категория</color>, <color\=#FFD100>Аспекты</color>, <color\=#FFD100>Статистика</color>.\n\\n\\nДля оборудования: используйте <color\=#FFD100>Оборудование</color> чтобы показать все оборудование, или отфильтровать по <color\=#FFD100>Слот</color> (например, точка подключения, модуль), <color\=#FFD100>Размер</color> (например, Маленький, Средний, Большой), <color\=#FFD100>Созданный</color>, или <color\=#FFD100>Мастерская</color>.\\n\\nИспользовать <color\=#FFD100>, \=</color> сравнить с товаром <color\=#FFD100>уровень</color>.\nПример: <color\=#FFD100>>10</color> показывает все предметы с уровнем выше этого <color\=#FFD100>10</color>.\\n\\nИспользовать <color\=#FFD100>нет аспекта</color> или <color\=#FFD100>аспект</color> для фильтрации элементов без или с аспектами.\\n\\nЧтобы сузить поиск, разделяйте разные термины пробелами.
+Enabled=Включено
+Consumables=Расходные материалы
+Plasma Fuel Cell=Плазменный топливный элемент
+<color\=#42D142>Charge Remaining</color> 77.8%=<color\=#42D142>Оставшийся заряд</color> 77.8%
+Disabled by Autopilot=Отключено автопилотом
+  "The everyday fuel used for in-system travel. Significantly increases travel velocity while active."=  «Повседневное топливо, используемое для путешествий внутри системы. Значительно увеличивает скорость движения во время активности».
+Volume: <color\=#FFD100>4m3</color> (1m3 each)=Объем: <color\=#FFD100>4м3</color> (1м3 каждый)
+<color\=#FFD100>Right-click</color> to customize=<color\=#FFD100>Щелкните правой кнопкой мыши</color> настроить
+<color\=#FFD100>Right-click</color> to use=<color\=#FFD100>Щелкните правой кнопкой мыши</color> использовать
+<color\=#FFD100>Ctrl + left-click</color> to halve the stack=<color\=#FFD100>Ctrl + щелчок левой кнопкой мыши</color> чтобы разделить стек вдвое
+Experience=Опыт
+Chisel Mk I - Mining(Surface) - 0:07:20=Chisel Mk I — Горное дело(Поверхность) — 0:07:20
+Current activity: Mining(Surface)=Текущая деятельность: Горное дело(Поверхность)
+<color\=#FFD100>Ctrl + Left-click</color> to go to settings.=<color\=#FFD100>Ctrl + щелчок левой кнопкой мыши</color> чтобы зайти в настройки.
+<color\=#FFD100>Right-click</color> to force disable.=<color\=#FFD100>Щелкните правой кнопкой мыши</color> принудительно отключить.
+When enabled: Your Autopilot will automatically seek out relevant activities when the game is left idle.\\n\\nWhile in a Space Station, interacting with the game will temporarily pause the Autopilot.\\n\\nThe Autopilot has a built in penalty for yield, enemy loot drops, XP and credits gained which can partly be improved through the skill tree.\\nMissions created by the Autopilot have reduced rewards.=Если включено: ваш автопилот будет автоматически искать соответствующие действия, когда игра простаивает.\\n\\nНаходясь на космической станции, взаимодействие с игрой временно приостанавливает автопилот.\\n\\nАвтопилот имеет встроенный штраф за урожай, выпадающую добычу противника, опыт и полученные кредиты, которые можно частично улучшить с помощью дерева навыков.\\nМиссии, созданные автопилотом, имеют уменьшенные награды.
+Autopilo<color\=#FFD100>[T]</color>=Автопилот<color\=#FFD100>[Т]</color>
+Crew=Экипаж
+Ores=Руды
+Chisel Mk I - Mining(Surface) - 0:06:22=Chisel Mk I — Горное дело(Поверхность) — 0:06:22
+Chisel Mk I - Mining(Surface) - 0:14:31=Chisel Mk I — Горное дело (Поверхность) — 0:14:31
+Chisel Mk I - Mining(Surface) - 0:11:09=Chisel Mk I — Горное дело (Поверхность) — 0:11:09
+Deliveries=Поставки
+Reputation Gained=Полученная репутация
+Tesak - Combat - 0:18:28=Тесак - Бой - 0:18:28
+Reputation Lost=Репутация потеряна
+Kills=Убийства
+Missions=Миссии
+Credits Spent=Кредиты потрачены
+Modules=Модули
+Chisel Mk I - Mining(Surface) - 0:29:47=Chisel Mk I — Горное дело (Поверхность) — 0:29:47
+Emergency Jumps=Аварийные прыжки
+Chisel Mk I - Mining(Surface) - 0:28:11=Chisel Mk I — Горное дело (Поверхность) — 0:28:11
+Chisel Mk I - Mining(Surface) - 0:06:38=Chisel Mk I — Горное дело (Поверхность) — 0:06:38
+Value: <color\=#FFD100>$1,509</color> ($503 each)=Ценить: <color\=#FFD100>$1,509</color> (503 доллара за штуку)
+52 / 100K=52/100К
+S=С
+  "Refines into Carbon and Silicon."=  «Перерабатывается в углерод и кремний».
+Rich Onexel=Рич Онексель
+Value: <color\=#FFD100>$582</color> ($291 each)=Ценить: <color\=#FFD100>$582</color> (291 доллар за штуку)
+Volume: <color\=#FFD100>30m3</color> (10m3 each)=Объем: <color\=#FFD100>30м3</color> (10м3 каждый)
+Volume: <color\=#FFD100>20m3</color> (10m3 each)=Объем: <color\=#FFD100>20м3</color> (10м3 каждый)
+  "Refines into Tungsten and Oxide."=  «Перерабатывается в вольфрам и оксид».
+Baryth=Барит
+Ore=руда
+Chisel Mk I - Mining(Surface) - 0:07:42=Chisel Mk I — Горное дело(Поверхность) — 0:07:42
+Information=Информация
+Autopilot=Автопилот
+ECHO stats=Статистика ЭХО
+Mindus Manufacturing=Миндус Производство
+R=Р
+B=Б
+N=Н
+Captain=Капитан
+Cargo space used:\\n<color\=#FFD100>56m3</color> / <color\=#FFD100>240m3</color>=Используемое грузовое пространство:\\n<color\=#FFD100>56м3</color> / <color\=#FFD100>240м3</color>
+<color\=#FFD100>Cargospace</color> of your currently active <color\=#FFD100>spaceship</color>=<color\=#FFD100>Грузовое отделение</color> из ваших текущих активных <color\=#FFD100>космический корабль</color>
+Level 10=Уровень 10
+Patrol Officer rank <color\=#FFD100>1</color>\nBounty Hunter rank <color\=#FFD100>1</color>\nIndustrial Magnate rank <color\=#FFD100>1</color>=Звание офицера патрульной службы <color\=#FFD100>1</color>\nРанг Охотника за головами <color\=#FFD100>1</color>\nранг «Промышленный магнат» <color\=#FFD100>1</color>
+Mining\nTotal Ores Mined: 1215\nSurface Ores Mined: 1205\nCore Ores Mined: 10\nSurface Ore Yield: 69.29%\nCore Ore Yield: 76.92%\nOres Stolen: 9\nSalvaging\nScrap salvaged: 84\nScrap yield: 97.67%\nItems salvaged: 0\nItem yield: 0.00%=Горное дело Всего добыто руд: 1215 Добыто руд на поверхности: 1205 Добыто керновых руд: 10 Добыча руды на поверхности: 69,29% Доходность керновой руды: 76,92% Украдено руд: 9 Утилизация Утилизировано лома: 84 Выход лома: 97,67% Утилизировано предметов: 0 Доходность предметов: 0,00%
+General=Общий
+Skills=Навыки
+Reputation=Репутация
+Conquest=Завоевание
+Home Station: <color\=#D14242>Not set</color>=Домашняя станция: <color\=#D14242>Не установлено</color>
+Stellar Industries=Стеллар Индастриз
+Docking Tunnel=Стыковочный туннель
+Defense Platform=Оборонная платформа
+Cargo Dock=Грузовой док
+Connector=Разъем
+<color\=#FFD100>Local</color> storage for crafting materials=<color\=#FFD100>Местный</color> хранилище для материалов для крафта
+401 / 20.0K=401/20,0К
+<color\=#FFD100>Global</color> storage for items=<color\=#FFD100>Глобальный</color> хранилище для вещей
+Value=Ценить
+90.0K=90,0 тыс.
+Docking Pad=Док-станция
+Ammo=Боеприпасы
+Available at Space Station:=Доступно на космической станции:
+Energy Field=Энергетическое поле
+Type=Тип
+Refreshes in:=Обновляется через:
+Filter:=Фильтр:
+PAC Round=PAC-раунд
+  "Penetrator round designed for autocannons, ideal for shredding armor and tearing through hulls."=  «Пробивной снаряд, предназначенный для автопушек, идеально подходит для кромсания брони и пробития корпусов».
+Volume: <color\=#FFD100>450m3</color> (0.0m3 each)=Объем: <color\=#FFD100>450м3</color> (0,0м3 каждый)
+Cost: <color\=#FFD100>$180K</color> ($2 each)=Расходы: <color\=#FFD100>180 тысяч долларов</color> (по 2 доллара за штуку)
+<color\=#FFD100>Right-click</color> to buy one=<color\=#FFD100>Щелкните правой кнопкой мыши</color> купить один
+<color\=#FFD100>Shift + Right-click</color> to buy more=<color\=#FFD100>Shift + щелчок правой кнопкой мыши</color> купить больше
+Unlimited amount available for purchase=Неограниченное количество доступно для покупки
+36.0K=36,0 тыс.
+Corebuster Charge=Корбастерный заряд
+  "Explosive charge that digs into asteroids and detonates the Core. Surface ores may be vaporized in the process."=  «Взрывной заряд, который врезается в астероиды и взрывает ядро. Поверхностные руды могут испариться в процессе».
+Volume: <color\=#FFD100>180m3</color> (0.0m3 each)=Объем: <color\=#FFD100>180м3</color> (0,0м3 каждый)
+Cost: <color\=#FFD100>$360K</color> ($10 each)=Расходы: <color\=#FFD100>360 тысяч долларов</color> (10 долларов за штуку)
+<color\=green>46</color> Mining Power=<color\=green>46</color> Горнодобывающая мощность
+Cutter Mk.II=Каттер Мк.II
+Equipped:=Оборудовано:
+Volume: <color\=#FFD100>90m3</color> (0.0m3 each)=Объем: <color\=#FFD100>90м3</color> (0,0м3 каждый)
+  "Ammo for Gatling turrets, four shots per clip. You'll need a lot of these. Luckily, they don't take up much cargo space."=  «Боезапас для турелей Гатлинга, по четыре выстрела в обойме. Их понадобится много. К счастью, они не занимают много грузового места».
+Small Mining Laser=Малый горный лазер
+Cost: <color\=#FFD100>$27.9K</color>=Расходы: <color\=#FFD100>27,9 тыс. долларов США</color>
+Volume: <color\=#FFD100>8m3</color>=Объем: <color\=#FFD100>8м3</color>
+  Requires <color\=#BFBFBF>Havoc Missile</color> Ammo=  Требует <color\=#BFBFBF>Ракета Хаос</color> Боеприпасы
+  Explosive damage=  Взрывной урон
+  2.0 attacks per second=  2,0 атаки в секунду
+<color\=green>55</color> Combat Power=<color\=green>55</color> Боевая мощь
+<color\=green>100</color> Combat Power=<color\=green>100</color> Боевая мощь
+<color\=green>110</color> Combat Power=<color\=green>110</color> Боевая мощь
+Frontier=Граница
+Hailfire Launcher Mk.III=Пусковая установка «Град» Mk.III
+Small Hailfire M-Launcher=Малая М-пусковая установка «Град»
+Cost: <color\=#FFD100>$60.0K</color> ($20 each)=Расходы: <color\=#FFD100>60,0 тыс. долларов США</color> (20 долларов за штуку)
+Volume: <color\=#FFD100>60m3</color> (0.0m3 each)=Объем: <color\=#FFD100>60м3</color> (0,0м3 каждый)
+Abandon=Покидать
+Track=Отслеживать
+Accept=Принимать
+Rewards:=Награды:
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Ore Sample collected: 0/18</color>\n <color\=#CB8C5D>Location: Uncharted Channel</color>\n\n<color\=#6A6A6A> - Deliver Ore Sample to Tower Axiom: 0/18 [90 m3]</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Образец руды собран: 0/18.</color>\n <color\=#CB8C5D>Местоположение: Неизведанный канал</color>\n\n<color\=#6A6A6A> - Доставить образец руды в башню Аксиома: 0/18 [90 м3]</color>\n
+Obliterator Bomb=Облитерирующая бомба
+  "Explosion!"=  "Взрыв!"
+No Active Missions=Нет активных миссий
+Collect Ore Sample=Собрать образец руды
+Mine Rich Onexel=Мой Рич Онексель
+Reclaim Salvage Rights=Восстановить права на утилизацию
+Support Dense Cerrax Mining=Поддержка плотного майнинга Cerrax
+Procure Solvent Cartridge=Приобретение картриджа с растворителем
+[Easy] - Surface=[Легко] — Поверхность
+A rogue asteroid of unknown composition has been spotted in this system. Head over there and collect Ore Sample for us to study! The ores can be mined from the asteroid's Surface. =В этой системе был обнаружен астероид-изгой неизвестного состава.\nОтправляйтесь туда и возьмите образец руды, чтобы мы могли его изучить!\nРуды можно добывать с поверхности астероида. 
+Twin Autocannon Mk.III=Спаренная автопушка Mk.III
+<color\=#FFD100>3,375</color> credits=<color\=#FFD100>3,375</color> кредиты
+<color\=#FFD100>300</color> Stellar Industries reputation=<color\=#FFD100>300</color> Репутация Стеллар Индастриз
+<color\=#FFD100>563</color> experience=<color\=#FFD100>563</color> опыт
+  0.5 attacks per second=  0,5 атаки в секунду
+  Energy damage=  Энергетический урон
+Cost: <color\=#FFD100>$40.8K</color>=Расходы: <color\=#FFD100>40,8 тыс. долларов США</color>
++14 Combat Power=+14 Боевая мощь
+  1.6 attacks per second=  1,6 атаки в секунду
+Plasma Spitter Mk.III=Плазменный плеватель Mk.III
+Small Plasma Repeater=Малый плазменный повторитель
+  0.6 attacks per second=  0,6 атаки в секунду
+Core Buster Mk.III=Core Buster Mk.III
+Medium Mining Launcher=Средняя шахтная пусковая установка
+Cost: <color\=#FFD100>$49.5K</color>=Расходы: <color\=#FFD100>49,5 тыс. долларов США</color>
+  45% Yield=  45% доходность
+  0.1 attacks per second=  0,1 атаки в секунду
+Asteroid Obliterator Mk.III=Облитератор астероидов Mk.III
+Medium Mining Cannon=Средняя шахтерская пушка
+Cost: <color\=#FFD100>$28.3K</color>=Расходы: <color\=#FFD100>28,3 тыс. долларов США</color>
+  40% Yield=  40% доходность
+  Core Mining =  Основной майнинг 
+Core Breaker Mk.III=Разрушитель ядер Mk.III
+Small Mining Launcher=Малая шахтная пусковая установка
+  Surface Mining =  Открытая добыча полезных ископаемых 
+  60% Yield=  60% доходность
++9 Mining Power=+9 к мощности добычи
+Toggle <color\=#FFD100>Shift</color> to compare=Переключать <color\=#FFD100>Сдвиг</color> сравнивать
+Small Double Gatling=Маленький двойной гатлинг
+Shredder Mk.III=Шредер Мк.III
+  16.1 attacks per second=  16,1 атак в секунду
+  Kinetic damage=  Кинетический урон
+Shatter Shell Clip=Зажим для разбитого панциря
+  Requires <color\=#BFBFBF>Shatter Shell Clip</color> Ammo=  Требует <color\=#BFBFBF>Зажим для разбитого панциря</color> Боеприпасы
+Cost: <color\=#FFD100>$24.6K</color>=Расходы: <color\=#FFD100>24,6 тыс. долларов США</color>
+Missile Launcher Mk.III=Ракетная установка Mk.III
+Medium Missile Launcher=Средняя ракетная установка
+Cannot equip on current ship!=Невозможно оборудовать текущий корабль!
+Cost: <color\=#FFD100>$50.9K</color>=Расходы: <color\=#FFD100>50,9 тыс. долларов США</color>
+Volume: <color\=#FFD100>16m3</color>=Объем: <color\=#FFD100>16м3</color>
+  Requires <color\=#BFBFBF>Plasma Microcell</color> Ammo=  Требует <color\=#BFBFBF>Плазменная микроячейка</color> Боеприпасы
+  2.1 attacks per second=  2,1 атаки в секунду
+Haleco Systems=Халеко Системы
+Plasma Repeater Mk.III=Плазменный повторитель Mk.III
+Medium Plasma Repeater=Средний плазменный повторитель
+  1.0 attacks per second=  1,0 атаки в секунду
+Cost: <color\=#FFD100>$50.2K</color>=Расходы: <color\=#FFD100>50,2 тыс. долларов США</color>
+Cost: <color\=#FFD100>$90.0K</color> ($1 each)=Расходы: <color\=#FFD100>90,0 тыс. долларов США</color> (1 доллар за штуку)
+SAB Round=САБ Раунд
+  "Releases a small seismic pulse upon impact."=  «При ударе выпускает небольшой сейсмический импульс».
+Cost: <color\=#FFD100>$360K</color> ($4 each)=Расходы: <color\=#FFD100>360 тысяч долларов</color> (4 доллара за штуку)
+Torpedo Core=Торпедное ядро
+  "A modular torpedo warhead used in most torpedo launch systems."=  «Модульная боеголовка торпеды, используемая в большинстве систем запуска торпед».
+Volume: <color\=#FFD100>1,200m3</color> (0.4m3 each)=Объем: <color\=#FFD100>1200 м3</color> (по 0,4м3 каждый)
+Cost: <color\=#FFD100>$630K</color> ($210 each)=Расходы: <color\=#FFD100>630 тысяч долларов</color> (210 долларов за штуку)
+Locator Beacon=Локаторный маяк
+  "Deploying a beacon allows you to return to an unmapped deep space location at a later time. Limited lifespan."=  «Развертывание маяка позволяет вам вернуться в неизведанное на карте место в глубоком космосе позже. Срок службы ограничен».
+Volume: <color\=#FFD100>0.5m3</color>=Объем: <color\=#FFD100>0,5м3</color>
+Sells for: <color\=#FFD100>$177</color>=Продается за: <color\=#FFD100>$177</color>
+Sells for: <color\=#FFD100>$352</color> ($88 each)=Продается за: <color\=#FFD100>$352</color> ($88 за шт.)
+<color\=#FFD100>Right-click</color> to sell one=<color\=#FFD100>Щелкните правой кнопкой мыши</color> продать один
+<color\=#FFD100>Shift + Right-click</color> to sell more=<color\=#FFD100>Shift + щелчок правой кнопкой мыши</color> продавать больше
+Game saved as autosave-0=Игра сохранена как автосохранение-0.
+Sort by Type=Сортировать по типу
+Sell all visible items that can be sold and are not favourite=Продайте все видимые предметы, которые можно продать и которые не являются любимыми.
+Medium Engine=Средний двигатель
+Cost: <color\=#FFD100>$19.2K</color>=Расходы: <color\=#FFD100>19,2 тыс. долларов США</color>
+Volume: <color\=#FFD100>0m3</color>=Объем: <color\=#FFD100>0м3</color>
+Reactor Mk.I=Реактор Мк.I
+Cost: <color\=#FFD100>$29.2K</color>=Расходы: <color\=#FFD100>29,2 тыс. долларов США</color>
+Volume: <color\=#FFD100>10m3</color>=Объем: <color\=#FFD100>10м3</color>
+  "Powers all ship systems. Staying within limits boosts power, exceeding them results in heavy penalties."=  «Приводит в действие все системы корабля. Пребывание в установленных пределах увеличивает мощность, превышение которых влечет за собой серьезные штрафы».
+We have to defend the station and wipe out all of the attacking ships.=Нам предстоит защитить станцию ​​и уничтожить все атакующие корабли.
+[Normal]=[Нормальный]
+Mine Dense Cerrax=Мой Плотный Серракс
+Construct Circuit Board=Построить печатную плату
+Procure Antimatter Particle=Добыть частицу антивещества
+Procure Stasis Chamber=Раздобыть стазисную камеру
+Station Defense=Станция обороны
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Corsair Syndicate destroyed: 0/4</color>\n<color\=#42D142> - Defend the station core</color>\n <color\=#CB8C5D>Location: Celestis Tower</color>\n\n<color\=#D14242>Hostile presence detected</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Корсарский Синдикат уничтожен: 0/4</color>\n<color\=#42D142> - Защитить ядро ​​станции</color>\n <color\=#CB8C5D>Место: Башня Селестиды.</color>\n\n<color\=#D14242>Обнаружено враждебное присутствие</color>\n
+<color\=green>74</color> Energy=<color\=green>74</color> Энергия
+<color\=green>42</color> Energy=<color\=green>42</color> Энергия
+Utixon Corp=Ютиксон Корп.
+Reactor Mk.III=Реактор Мк.III
+Small Reactor=Малый реактор
+  "Jettison this pass at the jump gate in Gamma Sarex to unlock new travel options."=  «Выбросьте этот пропуск у прыжковых ворот в Гамма Сарексе, чтобы открыть новые возможности для путешествий».
+Jump Gate Pass (Warzone Crimson)=Пропуск через врата (Warzone Crimson)
+Station Core=Ядро станции
+Cost: <color\=#FFD100>$5,912</color> ($1,478 each)=Расходы: <color\=#FFD100>$5,912</color> (1478 долларов США каждый)
+Volume: <color\=#FFD100>2m3</color> (0.5m3 each)=Объем: <color\=#FFD100>2м3</color> (0,5м3 каждый)
+Cost: <color\=#FFD100>$2,838</color> ($946 each)=Расходы: <color\=#FFD100>$2,838</color> (946 долларов за штуку)
+Volume: <color\=#FFD100>3m3</color> (1m3 each)=Объем: <color\=#FFD100>3м3</color> (1м3 каждый)
+Engine Mk.III=Двигатель Мк.III
+<color\=green>168</color> Thrust=<color\=green>168</color> Толкать
+Cost: <color\=#FFD100>$48.7K</color>=Расходы: <color\=#FFD100>48,7 тыс. долларов США</color>
+Cost: <color\=#FFD100>$55.1K</color>=Расходы: <color\=#FFD100>55,1 тыс. долларов США</color>
+  "Contains detailed instructions on how to create this module. Right-click to upload to the Forge."=  «Содержит подробные инструкции по созданию этого модуля. Щелкните правой кнопкой мыши, чтобы загрузить в Кузницу».
+Blueprint: Shield Generator [Medium]=Чертеж: генератор щита [средний]
+Cost: <color\=#FFD100>$44.2K</color>=Расходы: <color\=#FFD100>44,2 тыс. долларов США</color>
+  "Contains detailed instructions on how to create this turret. Right-click to upload to the Forge."=  «Содержит подробные инструкции по созданию этой турели. Щелкните правой кнопкой мыши, чтобы загрузить в кузницу».
+Blueprint: Missile Launcher [Medium]=Чертеж: ракетная установка [средний]
+Volume: <color\=#FFD100>1m3</color>=Объем: <color\=#FFD100>1м3</color>
+  "Increases combat power by a small amount."=  «Незначительно увеличивает боевую мощь».
++2% Combat Power=+2% боевой мощи
+Combat Power I=Боевая мощь I
+Booster=Бустер
+Game saved as autosave-1=Игра сохранена как автосохранение-1.
+STR Driftwood=STR Дрифтвуд
+<color\=#B2B2B2>Rookie</color> Oxlo Mk II-Class Hauler=<color\=#B2B2B2>Новобранец</color> Самосвал Oxlo Mk II-класса
+Cpt. Gray "Sharpshooter" Tucker=Капитан\nГрей «Снайпер» Такер
+An allied mining vessel has asked for aid in harvesting Dense Cerrax from this system. Travel to the miner's claim, and assist the vessel in Surface mining.=Союзное горнодобывающее судно запросило помощь в добыче Плотного Серракса из этой системы.\nОтправляйтесь к месту добычи шахтеров и помогите судну в добыче полезных ископаемых на поверхности.
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Dense Cerrax collected by Mindus Holdings: 0/18</color>\n <color\=#CB8C5D>Location: Uncharted Scar</color>\n\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Плотный Серракс, собранный Mindus Holdings: 0/18</color>\n <color\=#CB8C5D>Местоположение: Неизведанный Шрам</color>\n\n
+Salvage Ancient Fiber=Спасение древнего волокна
+Construct Durable Alloy=Создать прочный сплав
+Reclaim Asteroid Belt=Вернуть пояс астероидов
+SER Singularity=SER-сингулярность
+<color\=#B2B2B2>Rookie</color> Maniple-Class Corvette=<color\=#B2B2B2>Новобранец</color> Корвет класса Манипл
+Cpt. Martin "Panther" Sanders=Капитан\nМартин «Пантера» Сандерс
+Game saved as autosave-2=Игра сохранена как автосохранение-2.
+Recover Exotic Cargo=Найдите экзотический груз
+Delivery to Node Sigma=Доставка на узел Сигма
+Salvage Ancient Plates=Спасенные древние пластины
+[Normal] - Surface=[Нормальный] - Поверхность
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Dense Cerrax collected by Mindus Holdings: 0/16</color>\n<color\=#42D142> - Defend the miner from hostiles</color>\n <color\=#CB8C5D>Location: Uncharted Reach</color>\n\n<color\=#D14242>Hostile drones detected</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Плотный Серракс, собранный Mindus Holdings: 0/16</color>\n<color\=#42D142> - Защитите шахтера от врагов</color>\n <color\=#CB8C5D>Местоположение: Неизведанный Предел</color>\n\n<color\=#D14242>Обнаружены враждебные дроны</color>\n
+Scatterbeam Mk.III=Рассеивающий луч Mk.III
+Map [M]=Карта [М]
+Ship=Корабль
+<color\=#FFD100>Click</color> to enable.=<color\=#FFD100>Нажмите</color> чтобы включить.
+Transferring Rich Onexel to storage=Перенос Rich Onexel в хранилище
+Transferring Baryth to storage=Передача Барита на хранение
+Returning to Asteroid Field T-160=Возвращение в поле астероидов Т-160.
+ETA: <color\=#25E51F>Preparing Travel</color>=Расчетное время прибытия: <color\=#25E51F>Подготовка к путешествию</color>
+Warp Fuel: <color\=#42D142>Enabled</color> <color\=#6A6A6A>(Autopilot Efficiency: 0%)</color>=Варп-топливо: <color\=#42D142>Включено</color> <color\=#6A6A6A>(Эффективность автопилота: 0%)</color>
+Spd: <color\=#FFE3AA>0.0</color> ls/s=Скорость: <color\=#FFE3AA>0.0</color> лс/с
+Target: Asteroid Field T-160=Цель: Астероидное поле Т-160.
+Distance: 2268 ls=Дистанция: 2268 л.с.
+Patrol, Bounty and Industry Ops each pay in commendations which can be used to buy powerful equipment in their shop.=Патруль, Баунти и Промышленные операции выплачивают награды, которые можно использовать для покупки мощного оборудования в их магазине.
+Asteroid - Medium=Астероид - Средний
+Harvesting Dense Cerrax=Сбор плотного Серракса
+Surface: <color\=#1EFF00>Dense Cerrax</color>=Поверхность: <color\=#1EFF00>Плотный Серракс</color>
++1 Dense Cerrax=+1 Плотный Серракс
++13 exp=+13 опыта
+Refines into Titanium and Carbon.=Перерабатывается в титан и углерод.
+Core: Depleted=Ядро: истощено
+Distance: 0 ls=Расстояние: 0 л.с.
+Refines into Carbon and Silicon.=Перерабатывается в углерод и кремний.
+Asteroid - Large=Астероид - Большой
+Surface: Depleted=Поверхность: Истощенная
+Core: <color\=#0070FF>Halcyonite</color>=Ядро: <color\=#0070FF>Гальционит</color>
+Refines into Carbon, Iridium, and Astatine.=Перерабатывается в углерод, иридий и астат.
+<color\=#FFD100>Left-click</color> to pick up=<color\=#FFD100>Щелкните левой кнопкой мыши</color> забрать
+  "Refines into Titanium and Carbon."=  «Перерабатывается в титан и углерод».
+Dense Cerrax=Плотный Серракс
+Asteroid - Small=Астероид - Маленький
+Target: Tower Axiom=Цель: Аксиома Башни
+Distance: 2276 ls=Дистанция: 2276 л.с.
+Traveling to space station=Путешествие на космическую станцию
+The core of an asteroid is quite valuable. And I like credits.=Ядро астероида весьма ценно.\nА мне нравятся кредиты.
+<color\=#FFD100>Right-click</color> to disable=<color\=#FFD100>Щелкните правой кнопкой мыши</color> отключить
+Warp Fuel Efficiency: 0%=Эффективность варп-топлива: 0%
+Rudely interrupted by Vance=Грубо прерван Вэнсом
+<color\=#FFD100>Left-Click</color> to go to map=<color\=#FFD100>Щелчок левой кнопкой мыши</color> перейти на карту
+Jumps: <color\=#6A6A6A>(Target in system)</color>=Прыжки: <color\=#6A6A6A>(Цель в системе)</color>
+Subsector: OB-915 Cluster=Подсектор: Кластер ОБ-915
+System: Quan-54=Система: Цюань-54
+Type: <color\=#6A6A6A>Space Station</color>=Тип: <color\=#6A6A6A>Космическая станция</color>
+Target: <color\=#FFE3AA>Tower Axiom</color>=Цель: <color\=#FFE3AA>Аксиома Башни</color>
+Requesting docking clearance=Запрос разрешения на стыковку
+  "A powerful kinetic projectile used by railcannons."=  «Мощный кинетический снаряд, используемый железнодорожными пушками».
+Cost: <color\=#FFD100>$43.8K</color>=Расходы: <color\=#FFD100>43,8 тыс. долларов США</color>
+Cost: <color\=#FFD100>$72.1K</color>=Расходы: <color\=#FFD100>72,1 тыс. долларов США</color>
+Engine Mk.I=Двигатель Мк.I
+Volume: <color\=#FFD100>120m3</color> (10m3 each)=Объем: <color\=#FFD100>120м3</color> (10м3 каждый)
+Profit: $5,265=Прибыль: $5,265
+381 / 20.0K=381 / 20,0К
+Profit: $7,888=Прибыль: $7,888
+0 / 20.0K=0 / 20,0К
+Scanner Mk.I=Сканер Мк.I
+  "Highly volatile elemental particles suspended in a magnetic field. Used in Plasma Cannons."=  «Очень летучие элементарные частицы, взвешенные в магнитном поле. Используется в плазменных пушках».
+You need to be Friendly with Stellar Industries to purchase this ship.=Чтобы купить этот корабль, вам нужно быть дружелюбным со Stellar Industries.
+You need to be Cordial with Stellar Industries to purchase this ship.=Чтобы купить этот корабль, вам нужно быть сердечным со Stellar Industries.
+Hull durability: <color\=#B0FFFF>3.2x</color>=Прочность корпуса: <color\=#B0FFFF>3,2x</color>
+Vectura <size\=12><color\=#7D87BF>Ferry</color></size>=Вектора <size\=12><color\=#7D87BF>Перевозить</color></size>
+Autocannon Mk.III=Автопушка Mk.III
+Small Autocannon=Маленькая автопушка
+Tonnage: <color\=#B0FFFF>260</color>=Тоннаж: <color\=#B0FFFF>260</color>
+Next=Следующий
+Boosters: <color\=#B0FFFF>1</color>=Бустеры: <color\=#B0FFFF>1</color>
+Not as vulnerable as Skiffs, Hewer sized mining ships open up more possibilities for gathering ores.=Не такие уязвимые, как скиффы, шахтерские корабли размером с рубителя открывают больше возможностей для сбора руды.
+Carbo-Class Hewer=Рубец Карбо-класса
+Carbo <size\=12><color\=#7D87BF>Hewer</color></size>=Карбо <size\=12><color\=#7D87BF>Хевер</color></size>
+Officers: <color\=#B0FFFF>1</color>=Офицеры: <color\=#B0FFFF>1</color>
+Officers: <color\=#B0FFFF>2</color>=Офицеры: <color\=#B0FFFF>2</color>
+Hardpoints: <color\=#B0FFFF>1 [1S]</color>=Точки крепления: <color\=#B0FFFF>1 [1С]</color>
+Cutter Mk.III=Каттер Мк.III
+Dolabra <size\=12><color\=#7D87BF>Skiff</color></size>=Долабра <size\=12><color\=#7D87BF>Скиф</color></size>
+Tugbit <size\=12><color\=#7D87BF>Skiff</color></size>=Тагбит <size\=12><color\=#7D87BF>Скиф</color></size>
+Bore <size\=12><color\=#7D87BF>Skiff</color></size>=Отверстие <size\=12><color\=#7D87BF>Скиф</color></size>
+Quan-54<color\=#FFF2B2> [3]</color>=Цюань-54<color\=#FFF2B2> [3]</color>
+Canis Majoris<color\=#FFF2B2> [1]</color>=Большой Пес<color\=#FFF2B2> [1]</color>
+Topaz-7, the Motherlode=Топаз-7, Родина
+Cudal <size\=12><color\=#7D87BF>Cutter</color></size>=Кудал <size\=12><color\=#7D87BF>Резак</color></size>
+You are here=Вы здесь
+Space Station=Космическая станция
+Tower Axiom=Аксиома Башни
+Hull durability: <color\=#B0FFFF>1.2x</color>=Прочность корпуса: <color\=#B0FFFF>1,2x</color>
+A compact mining ship, specialized for quick resource gathering in asteroid fields.=Компактный шахтерский корабль, специализирующийся на быстром сборе ресурсов на астероидных полях.
+Dolabra-Class Skiff=Скиф класса Долабра
+Havoc Missile=Ракета Хаос
+  "Combat missile with a built-in guidance system."=  «Боевая ракета со встроенной системой наведения».
+Volume: <color\=#FFD100>300m3</color> (0.0m3 each)=Объем: <color\=#FFD100>300м3</color> (0,0м3 каждый)
+Cost: <color\=#FFD100>$75.0K</color> ($5 each)=Расходы: <color\=#FFD100>75,0 тыс. долларов США</color> (5 долларов за штуку)
+Buy=Купить
+Margil-Class Cutter=Резак класса Маргил
+A light combat craft, usually armed with a single turret. Fast and expendable.=Легкий боевой корабль, обычно вооруженный одной башней.\nБыстрый и расходный материал.
+Size: <color\=#B0FFFF>1</color>=Размер: <color\=#B0FFFF>1</color>
+Size: <color\=#B0FFFF>2</color>=Размер: <color\=#B0FFFF>2</color>
+Role: <color\=#B0FFFF>Combat</color>=Роль: <color\=#B0FFFF>Бой</color>
+Role: <color\=#B0FFFF>Mining</color>=Роль: <color\=#B0FFFF>Горное дело</color>
+Distance: 2270 ls=Расстояние: 2270 л.с.
+15.0K=15,0 тыс.
+Plasma Cell=Плазменная клетка
+Cost: <color\=#FFD100>$270K</color> ($3 each)=Расходы: <color\=#FFD100>270 тысяч долларов</color> (3 доллара за штуку)
+Volume: <color\=#FFD100>360m3</color> (0.0m3 each)=Объем: <color\=#FFD100>360м3</color> (0,0м3 каждый)
+  "Lightweight plasma charge pack for high-rate repeater fire."=  «Легкий плазменный заряд для скоростной ретрансляционной стрельбы».
+I'm sorry Dave, I ... Wait, that's not right.=Прости, Дэйв, я... Подожди, это неправильно.
+Plasma Microcell=Плазменная микроячейка
+Cost: <color\=#FFD100>$27.0K</color>=Расходы: <color\=#FFD100>27,0 тыс. долларов США</color>
+Volume: <color\=#FFD100>5m3</color>=Объем: <color\=#FFD100>5м3</color>
+Small Scanner=Маленький сканер
+Volume: <color\=#FFD100>100m3</color> (10m3 each)=Объем: <color\=#FFD100>100м3</color> (10м3 каждый)
+Volume: <color\=#FFD100>110m3</color> (10m3 each)=Объем: <color\=#FFD100>110м3</color> (10м3 каждый)
+Cost: <color\=#FFD100>$30.8K</color>=Расходы: <color\=#FFD100>30,8 тыс. долларов США</color>
+Small Engine=Маленький двигатель
+Cost: <color\=#FFD100>$55.9K</color>=Расходы: <color\=#FFD100>55,9 тыс. долларов США</color>
+<color\=green>73</color> Precision=<color\=green>73</color> Точность
+<color\=green>56</color> Precision=<color\=green>56</color> Точность
+<color\=green>28</color> Precision=<color\=green>28</color> Точность
+Scanner Mk.III=Сканер Мк.III
+Medium Scanner=Средний сканер
+Profit: $582=Прибыль: $582
+Volume: <color\=#FFD100>290m3</color> (10m3 each)=Объем: <color\=#FFD100>290м3</color> (10м3 каждый)
+Volume: <color\=#FFD100>290m3</color>=Объем: <color\=#FFD100>290м3</color>
+  "Only useful for its titanium housing now."=  «Теперь он полезен только своим титановым корпусом».
+Empty Cell=Пустая ячейка
+Sells for: <color\=#FFD100>$7,605</color> ($585 each)=Продается за: <color\=#FFD100>$7,605</color> (585 долларов за штуку)
+Sells for: <color\=#FFD100>$7,020</color> ($585 each)=Продается за: <color\=#FFD100>$7,020</color> (585 долларов за штуку)
+Sells for: <color\=#FFD100>$6,435</color> ($585 each)=Продается за: <color\=#FFD100>$6,435</color> (585 долларов за штуку)
+Sells for: <color\=#FFD100>$5,850</color> ($585 each)=Продается за: <color\=#FFD100>$5,850</color> (585 долларов за штуку)
+Sells for: <color\=#FFD100>$5,265</color> ($585 each)=Продается за: <color\=#FFD100>$5,265</color> (585 долларов за штуку)
+Volume: <color\=#FFD100>130m3</color> (10m3 each)=Объем: <color\=#FFD100>130м3</color> (10м3 каждый)
+Dense Baryth=Плотный барит
+  "Refines into Carbon, Iridium, and Astatine."=  «Перерабатывается в углерод, иридий и астат».
+Halcyonite=Гальционит
+Move to materials <color\=#FFD100>Hold left-click</color>, respects any filter set.=Перейти к материалам <color\=#FFD100>Удерживайте левую кнопку мыши</color>, учитывает любой набор фильтров.
+Move to armory <color\=#FFD100>Hold left-click</color>, respects any filter set.=Перейти в арсенал <color\=#FFD100>Удерживайте левую кнопку мыши</color>, учитывает любой набор фильтров.
+481 / 20.0K=481 / 20,0К
++11 Power=+11 Сила
+Cost: <color\=#FFD100>$58.6K</color>=Расходы: <color\=#FFD100>58,6 тыс. долларов США</color>
+Medium Reactor=Средний реактор
+Cancel=Отмена
+Profit: $5,440=Прибыль: $5,440
+Placeholder=Заполнитель
+Sell=Продавать
+  50% Yield=  50% доходность
+  0.7 attacks per second=  0,7 атаки в секунду
+Mining Twin Slicer Mk.III=Mining Twin Slicer Mk.III
+Medium Twin Mining Laser=Средний двойной горный лазер
+ARM-7 Slug=АРМ-7 Пуля
+18.0K=18,0 тыс.
+  "Upgraded fuel for in-system travel. Its speed boost and increased efficiency makes it a favored choice for commercial use."=  «Усовершенствованное топливо для внутрисистемных путешествий. Увеличение скорости и повышенная эффективность делают его предпочтительным выбором для коммерческого использования».
+Ion Fuel Cell=Ионный топливный элемент
+Medium Laser=Средний лазер
+Laserturret I Mk.II=Лазерная турель I Mk.II
+Spirit Design=Духовный дизайн
++16 Precision=+16 Точность
+Value: <color\=#FFD100>$5,440</color> ($272 each)=Стоимость: <color\=#FFD100>$5,440</color> (272 доллара за штуку)
+Sells for: <color\=#FFD100>$5,440</color> ($272 each)=Продается за: <color\=#FFD100>$5,440</color> (272 доллара за штуку)
+Sells for: <color\=#FFD100>$7,888</color> ($272 each)=Продается за: <color\=#FFD100>$7,888</color> (272 доллара за штуку)
+Volume: <color\=#FFD100>200m3</color> (10m3 each)=Объем: <color\=#FFD100>200м3</color> (10м3 каждый)
+Volume: <color\=#FFD100>200m3</color>=Объем: <color\=#FFD100>200м3</color>
+Base Max Speed: <color\=#F5EBCC>51 ls/s</color>=Базовая максимальная скорость: <color\=#F5EBCC>51 л/с</color>
+Cargo Hold: <color\=#F5EBCC>130 (Base: 70)</color>=Грузовой отсек: <color\=#F5EBCC>130 (База: 70)</color>
+Cargo Hold: <color\=#F5EBCC>370 (Base: 310)</color>=Грузовой отсек: <color\=#F5EBCC>370 (База: 310)</color>
+Small Laser=Маленький лазер
+Locked Container=Запертый контейнер
+  "Find a nearby <color\=#FFD100>Steel Vultures</color> station, they will know how to crack these. For a modest fee of course."=  «Найди ближайший <color\=#FFD100>Стальные стервятники</color> станция, они знают, как их взломать.\nРазумеется, за скромную плату».
+Clear Search=Очистить поиск
+Base Max Speed: <color\=#F5EBCC>71 ls/s</color>=Базовая максимальная скорость: <color\=#F5EBCC>71 л/с</color>
+Acceleration: <color\=#F5EBCC>12 ls/s</color>=Ускорение: <color\=#F5EBCC>12 л/с</color>
+Acceleration: <color\=#F5EBCC>19 ls/s</color>=Ускорение: <color\=#F5EBCC>19 л/с</color>
+You need to be level 13 in order to purchase this ship.=Чтобы приобрести этот корабль, вам необходимо достичь 13 уровня.
+You need to be level 12 in order to purchase this ship.=Чтобы приобрести этот корабль, вам необходимо достичь 12 уровня.
+You need to be level 14 in order to purchase this ship.=Чтобы приобрести этот корабль, вам необходимо достичь 14 уровня.
+Previous=Предыдущий
+RedStar Forge=Кузница Красной Звезды
+Hardpoints: <color\=#B0FFFF>2 [2S]</color>=Точки крепления: <color\=#B0FFFF>2 [2С]</color>
+Hull durability: <color\=#B0FFFF>2.0x</color>=Прочность корпуса: <color\=#B0FFFF>2,0x</color>
+Shield durability: <color\=#B0FFFF>0.7x</color>=Прочность щита: <color\=#B0FFFF>0,7x</color>
+Shield durability: <color\=#B0FFFF>0.9x</color>=Прочность щита: <color\=#B0FFFF>0,9x</color>
+Canisec=Канисек
+Cpt. Sloan "Raidair" Anders=Капитан\nСлоан «Рейдэр» Андерс
+<color\=#80B2FF>Regular</color> Interceptor-Class Cutter=<color\=#80B2FF>Обычный</color> Резак класса «Перехватчик»
+CSC Deputy=Заместитель КСК
+Cargo Hold: <color\=#F5EBCC>560 (Base: 500)</color>=Грузовой отсек: <color\=#F5EBCC>560 (База: 500)</color>
+Base Max Speed: <color\=#F5EBCC>48 ls/s</color>=Базовая максимальная скорость: <color\=#F5EBCC>48 л/с</color>
+Acceleration: <color\=#F5EBCC>16 ls/s</color>=Ускорение: <color\=#F5EBCC>16 л/с</color>
+Small Salvage Laser=Маленький спасательный лазер
+Second-Hand Salvage Laser=Подержанный аварийный лазер
+<color\=green>35</color> Salvage Power=<color\=green>35</color> Спасательная сила
+  Surface Salvage =  Спасение поверхности 
+  "Almost worse than no salvage laser at all."=  «Почти хуже, чем вообще отсутствие спасательного лазера».
+Cargo space used:\\n<color\=#FFD100>6m3</color> / <color\=#FFD100>240m3</color>=Используемое грузовое пространство:\\n<color\=#FFD100>6м3</color> / <color\=#FFD100>240м3</color>
+Quan-54 (A-Type)=Цюань-54 (Тип А)
+Star=Звезда
+Can't travel to location.=Не могу поехать в локацию.
+OB-915 Cluster<color\=#FFF2B2> [2]</color>=Кластер ОБ-915<color\=#FFF2B2> [2]</color>
+System=Система
+Controlled by <color\=#42D142>Stellar Industries</color>=Контролируется <color\=#42D142>Стеллар Индастриз</color>
+Mindus Holdings=Миндус Холдингс
+Controlled by <color\=#42D142>Mindus Holdings</color>=Контролируется <color\=#42D142>Миндус Холдингс</color>
+Space Stations:=Космические станции:
+Quan-54=Цюань-54
+Owner: <color\=#42D142>Stellar Industries</color>=Владелец: <color\=#42D142>Стеллар Индастриз</color>
+Facilities:=Удобства:
+Harvesting Dense Onexel=Сбор плотного онекселя
++1 Dense Onexel=+1 Плотный Онексель
+Dense Onexel=Плотный Онексель
+Surface: <color\=#1EFF00>Dense Onexel</color>=Поверхность: <color\=#1EFF00>Плотный Онексель</color>
+Distance: 2280 ls=Дистанция: 2280 л.с.
+Asteroids have a chance to drop crystals, which can be sold for profit or used in crafting.=С астероидов есть шанс выбросить кристаллы, которые можно продать с целью получения прибыли или использовать в крафте.
+Experience: <color\=#FFE3AA>3,808 / 4,000</color>=Опыт: <color\=#FFE3AA>3,808 / 4,000</color>
+Level: <color\=#B0FFFF>10</color>=Уровень: <color\=#B0FFFF>10</color>
+<color\=#FFD100>Right-Click</color> to deactivate=<color\=#FFD100>Щелкните правой кнопкой мыши</color> деактивировать
+<color\=#42D142>Active</color>=<color\=#42D142>Активный</color>
+Target: <color\=#6A6A6A>None</color>=Цель: <color\=#6A6A6A>Никто</color>
+Time to reload: 1.00=Время перезагрузки: 1.00
+Transferring Dense Onexel to storage=Перенос Dense Onexel в хранилище
+Distance: 2274 ls=Дистанция: 2274 л.с.
+Distance: 2274 ls=Дистанция: 2274 л.с.
+You can change your drone loadout in the Personal Hangar.=Вы можете изменить комплектацию дрона в Личном ангаре.
+Cargo space used:\\n<color\=#FFD100>26m3</color> / <color\=#FFD100>240m3</color>=Используемое грузовое пространство:\\n<color\=#FFD100>26м3</color> / <color\=#FFD100>240м3</color>
+Mining\nTotal Ores Mined: 1261\nSurface Ores Mined: 1251\nCore Ores Mined: 10\nSurface Ore Yield: 69.15%\nCore Ore Yield: 76.92%\nOres Stolen: 9\nSalvaging\nScrap salvaged: 84\nScrap yield: 97.67%\nItems salvaged: 0\nItem yield: 0.00%=Горное дело Всего добыто руд: 1261 Добыто руд на поверхности: 1251 Добыто керновых руд: 10 Доходность руды на поверхности: 69,15% Доходность керновой руды: 76,92% Украдено руд: 9 Утилизация Утилизировано лома: 84 Выход лома: 97,67% Утилизировано предметов: 0 Доходность предметов: 0,00%
+Cargo space used:\\n<color\=#FFD100>36m3</color> / <color\=#FFD100>240m3</color>=Используемое грузовое пространство:\\n<color\=#FFD100>36м3</color> / <color\=#FFD100>240м3</color>
+Enter Name...=Введите имя...
+< Back=< Назад
+autosave-2=автосохранение-2
+Quan-54 - Asteroid Field T-160=Цюань-54 — Астероидное поле Т-160
+Cargo space used:\\n<color\=#FFD100>46m3</color> / <color\=#FFD100>240m3</color>=Используемое грузовое пространство:\\n<color\=#FFD100>46м3</color> / <color\=#FFD100>240м3</color>
+Reloading...=Перезагрузка...
+Mining\nTotal Ores Mined: 1264\nSurface Ores Mined: 1254\nCore Ores Mined: 10\nSurface Ore Yield: 69.05%\nCore Ore Yield: 76.92%\nOres Stolen: 9\nSalvaging\nScrap salvaged: 84\nScrap yield: 97.67%\nItems salvaged: 0\nItem yield: 0.00%=Горное дело Всего добыто руд: 1264 Добыто руд на поверхности: 1254 Добыто керновых руд: 10 Добыча руды на поверхности: 69,05% Выход керновой руды: 76,92% Украдено руд: 9 Утилизация Утилизировано лома: 84 Выход лома: 97,67% Утилизировано предметов: 0 Доходность предметов: 0,00%
+Click to travel=Нажмите, чтобы путешествовать
+Target: Craghold Gamma=Цель: Крэгхолд Гамма
+Distance: 3215 ls=Дистанция: 3215 л.с.
+Cpt. Hunter "Extront" Diaz=Капитан\nХантер «Extront» Диас
+CSC Guardianate=CSC Guardianate
+Craghold Gamma=Крэгхолд Гамма
+Materials stored: <color\=#FFD100>230m3</color>=Хранятся материалы: <color\=#FFD100>230м3</color>
+Dense Cerrax, Dense Onexel=Плотный Серракс, Плотный Онексель
+Forge Industries is known for Industry Ops. If you have a mining and/or salvaging capable ship, head over to one of their stations.=Forge Industries известна своими отраслевыми операциями.\nЕсли у вас есть корабль, способный добывать и/или собирать мусор, отправляйтесь на одну из их станций.
+Anomaly detected!=Обнаружена аномалия!
+Autopilot will be disabled.=Автопилот будет отключен.
+Investigate=Расследовать
+Mining\nTotal Ores Mined: 1264\nSurface Ores Mined: 1254\nCore Ores Mined: 10\nSurface Ore Yield: 69.01%\nCore Ore Yield: 76.92%\nOres Stolen: 9\nSalvaging\nScrap salvaged: 84\nScrap yield: 97.67%\nItems salvaged: 0\nItem yield: 0.00%=Горное дело Всего добыто руд: 1264 Добыто руд на поверхности: 1254 Добыто керновых руд: 10 Доход руды на поверхности: 69,01% Доход керновой руды: 76,92% Украдено руд: 9 Утилизация Утилизировано лома: 84 Выход лома: 97,67% Утилизировано предметов: 0 Доходность предметов: 0,00%
+Craghold Gamma <size\=12><color\=#42D142>(Mindus Holdings)</color></size>=Крэгхолд Гамма <size\=12><color\=#42D142>(Миндус Холдингс)</color></size>
+Cost: <color\=#FFD100>$45.6K</color>=Расходы: <color\=#FFD100>45,6 тыс. долларов США</color>
+  2 Manual Tractor Beams=  2 ручных притягивающих луча
+<color\=green>4</color> Tractor Beams=<color\=green>4</color> Притягивающие балки
+Cost: <color\=#FFD100>$618K</color> ($206 each)=Расходы: <color\=#FFD100>618 тысяч долларов</color> (206 долларов за штуку)
+Tractor Beam Mk.III=Притягивающий луч Mk.III
+Medium Tractor Beam=Средний притягивающий луч
+Cost: <color\=#FFD100>$51.7K</color>=Расходы: <color\=#FFD100>51,7 тыс. долларов США</color>
+Collect Irradiated Ore=Соберите облученную руду
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Irradiated Ore collected: 0/21</color>\n <color\=#CB8C5D>Location: Flickering Depths</color>\n\n<color\=#D14242>Automated defenses detected</color>\n<color\=#BF9933>Hazard detected: Radiation</color>\n<color\=#6A6A6A> - Deliver Irradiated Ore to Craghold Gamma: 0/21 [105 m3]</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Собрано облученной руды: 0/21.</color>\n <color\=#CB8C5D>Местоположение: Мерцающие глубины.</color>\n\n<color\=#D14242>Обнаружена автоматическая защита</color>\n<color\=#BF9933>Обнаружена опасность: Радиация</color>\n<color\=#6A6A6A> - Доставить облученную руду в Крэгхолд Гамма: 0/21 [105 м3]</color>\n
+Collect Faintly Glowing Ore=Соберите слабо светящуюся руду
+A rogue asteroid of unknown composition has been spotted in this system. Head over there and collect Irradiated Ore for us to study! The ores can be mined from the asteroid's Surface. =В этой системе был обнаружен астероид-изгой неизвестного состава.\nОтправляйтесь туда и соберите облученную руду, чтобы мы могли ее изучить!\nРуды можно добывать с поверхности астероида. 
+<color\=#FFD100>300</color> Mindus Holdings reputation=<color\=#FFD100>300</color> Репутация Mindus Holdings
+Distance: 3210 ls=Расстояние: 3210 л.с.
+Chisel Mk I - Mining(Surface) - 0:16:22=Chisel Mk I — Горное дело(Поверхность) — 0:16:22
+We could really use some upgrades. Let's go find some new equipment.=Нам действительно могли бы пригодиться некоторые обновления.\nПойдем искать новое оборудование.
+Materials stored: <color\=#FFD100>50m3</color>=Хранятся материалы: <color\=#FFD100>50м3</color>
+autosave-0=автосохранение-0
+autosave-1=автосохранение-1
+Game saved as 1111111=Игра сохранена как 1111111.
+Quan-54 - Craghold Gamma=Цюань-54 - Крэгхолд Гамма
+Value: <color\=#FFD100>$296</color> ($74 each)=Стоимость: <color\=#FFD100>$296</color> (74 доллара за штуку)
+Amount=Количество
+Astatine=Астат
+Platinum=Платина
+Iridium=Иридий
+Carbon=Углерод
+Tungsten=вольфрам
+Silicon=Кремний
+Molten refined Titanium for use in crafting.=Расплавленный очищенный титан для использования в крафте.
+Titanium=Титан
+<color\=#1991C6>Titanium</color>=<color\=#1991C6>Титан</color>
+Automatically refine materials=Автоматически уточнять материалы
+Oxide=Окись
+Cost: $260=Стоимость: 260 долларов США.
+Result:=Результат:
+Titanium x0.7=Титан х0,7
+Processing time: 00:07:48=Время обработки: 00:07:48
+Refine=Уточнить
+Carbon x27.34=Углерод x27,34
+Silicon x5.61=Кремний х5,61
+CSC Marshal=КСК Маршал
+Cpt. Spencer "Fyury" Walker=Капитан\nСпенсер «Фьюри» Уокер
+Cpt. Remy "Alby Sacah" Carson=Капитан\nРеми «Алби Сака» Карсон
+<color\=#80B2FF>Regular</color> Auger ERC-2-Class Dredger=<color\=#80B2FF>Обычный</color> Земснаряд шнековый ERC-2-класса
+MIN Obsidian=МИН Обсидиан
+Mine Dense Onexel=Мой плотный Onexel
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Pirate miners repelled: 0/2</color>\n <color\=#CB8C5D>Location: Trap Echo</color>\n\n<color\=#D14242>Hostile presence detected</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Пираты-шахтеры отбиты: 0/2</color>\n <color\=#CB8C5D>Местоположение: Ловушка Эхо</color>\n\n<color\=#D14242>Обнаружено враждебное присутствие</color>\n
+[Easy]=[Легкий]
+A group of pirates has set up an illegal mining operation in our system. Head out there, and chase off any pirates strip-mining the area!=Группа пиратов организовала незаконную операцию по добыче полезных ископаемых в нашей системе.\nОтправляйтесь туда и прогоните пиратов, занимающихся минированием территории!
+Cost: <color\=#FFD100>$28.8K</color>=Расходы: <color\=#FFD100>28,8 тыс. долларов США</color>
+Cost: <color\=#FFD100>$26.1K</color>=Расходы: <color\=#FFD100>26,1 тыс. долларов США</color>
+Deployable Mining Turret=Развертываемая шахтерская турель
+Blueprint: Locator Beacon=Чертеж: локаторный маяк
+Blueprint: Mining Laser [Small]=Чертеж: горный лазер [маленький]
+  "Increases mining power by a small amount."=  «Незначительно увеличивает мощность майнинга».
+Cost: <color\=#FFD100>$29.1K</color>=Расходы: <color\=#FFD100>29,1 тыс. долларов США</color>
+Hazard Protection I=Защита от опасностей I
+  "Reduces damage taken from environmental hazards by 50%, and stops automated systems from trying to evade this damage."=  «Уменьшает ущерб от экологических опасностей на 50% и не дает автоматизированным системам избежать этого ущерба».
+Mining Power I=Горная мощность I
++2% Mining Power=+2% мощности майнинга
+Health: <color\=#42D142>100%</color>=Здоровье: <color\=#42D142>100%</color>
+Automatically repairs at space station=Автоматически ремонтируется на космической станции.
+  "A standard addition for mining ops. Folds out on deployment, how else would it fit in your cargo? 15 second deployment cooldown."=  «Стандартное дополнение для добычи полезных ископаемых. Раскладывается при развертывании, а как еще оно поместится в ваш груз? Время восстановления развертывания — 15 секунд».
+Medium Shield Generator=Средний генератор щита
+Shield Mk.III=Щит Мк.III
+<color\=green>+109%</color> Shield HP=<color\=green>+109%</color> Здоровье щита
+<color\=green>+72%</color> Shield HP=<color\=green>+72%</color> Здоровье щита
+  Recharge Delay 5s=  Задержка перезарядки 5 с.
+Cost: <color\=#FFD100>$60.9K</color>=Расходы: <color\=#FFD100>60,9 тыс. долларов США</color>
+  "Contains detailed instructions on how to create this consumables. Right-click to upload to the Forge."=  «Содержит подробные инструкции по созданию этого расходного материала. Щелкните правой кнопкой мыши, чтобы загрузить в Кузницу».
+  6 Slots=  6 слотов
+<color\=green>163</color> Drone Power=<color\=green>163</color> Мощность дрона
+Drone Bay Mk.III=Дрон Бэй Mk.III
+Medium Drone Bay=Средний залив дронов
+Hull Kit Mk.I=Халл-кит Mk.I
+Cost: <color\=#FFD100>$42.9K</color>=Расходы: <color\=#FFD100>42,9 тыс. долларов США</color>
+Increases Engine thrust by <color\=#FFD100>10%</color>.=Увеличивает тягу двигателя на <color\=#FFD100>10%</color>.
+Microthruster Array=Микродвигательная решетка
++14 Precision=+14 Точность
+<color\=green>+83%</color> Hull HP=<color\=green>+83%</color> Корпус HP
+<color\=green>+27%</color> Hull HP=<color\=green>+27%</color> Корпус HP
+Hull Kit Mk.III=Комплект корпуса Mk.III
+Small Hull Kit=Малый комплект корпуса
+Small Shield Generator=Малый генератор щита
+Cost: <color\=#FFD100>$33.8K</color>=Расходы: <color\=#FFD100>33,8 тыс. долларов США</color>
+Small Armor Plating=Малая броня
+Armor Plating Mk.III=Броневая обшивка Mk.III
+<color\=green>+80%</color> Armor HP=<color\=green>+80%</color> Броня HP
+  Damage resistance 16%=  Сопротивление урону 16%
+  Corrosion vulnerability 25%=  Уязвимость к коррозии 25%
++15 Hull HP=+15 прочности корпуса
+Cost: <color\=#FFD100>$41.3K</color>=Расходы: <color\=#FFD100>41,3 тыс. долларов США</color>
+Mining Claim A-572=Заявление о добыче полезных ископаемых A-572
+<color\=#CB8C5D>Asteroids</color> 13 - 15=<color\=#CB8C5D>Астероиды</color> 13 - 15
+<color\=#CB8C5D>Asteroids</color> 7 - 8=<color\=#CB8C5D>Астероиды</color> 7 - 8
+<color\=#CB8C5D>Ores</color> Rich Cerrax, Dromium, Baryth, Radiant Amberic=<color\=#CB8C5D>Руды</color> Насыщенный Церракс, Дромиум, Барит, Сияющая амбра
+<color\=#CB8C5D>Wealth</color> 85.6%=<color\=#CB8C5D>Богатство</color> 85.6%
+<color\=#CB8C5D>Wealth</color> 86.1%=<color\=#CB8C5D>Богатство</color> 86.1%
+  "Only one active mining claim is allowed per system. The oldest claim's nav coordinates will be overwritten."=  «В каждой системе допускается только одна активная заявка на добычу полезных ископаемых. Навигационные координаты самой старой заявки будут перезаписаны».
+Cost: <color\=#FFD100>$10.5K</color>=Расходы: <color\=#FFD100>10,5 тыс. долларов США</color>
+Mining Claim A-796=Заявление о добыче полезных ископаемых A-796
+<color\=#CB8C5D>Ores</color> Onexel, Rich Onexel, Baryth, Dense Onexel=<color\=#CB8C5D>Руды</color> Онексель, насыщенный онексель, барит, плотный онексель
+<color\=#9D9D9D>Objectives:</color>\n\n<color\=#E9E9E9> - Deliver Dense Cerrax to Craghold Gamma: 0/10 [100 m3]</color>\n=<color\=#9D9D9D>Цели:</color>\n\n<color\=#E9E9E9> - Доставить Плотного Серракса в Крэгхолд Гамма: 0/10 [100 м3]</color>\n
+Collect Dusty Ore=Соберите пыльную руду
+Drifter, we need to get a lot more Dense Cerrax from the asteroid's Surface. We don't care about the source, just get that Dense Cerrax over here!=Скиталец, нам нужно добыть как можно больше Денса Серракса с поверхности астероида.\nНас не волнует источник, просто принесите сюда этого Плотного Серракса!
+Railgun Mk.III=Рейлган Мк.III
+50 / 20.0K=50 / 20,0К
+@UIDepositInCargo=@UIDepositInCargo
+@UICraft=@UICraft
+Processing time: 00:00:03\nCost: $126=Время обработки: 00:00:03 Стоимость: $126
+Tungsten Carbide=Карбид вольфрама
+Ingredients:=Ингредиенты:
+Tungsten Carbide (9)=карбид вольфрама (9)
+Repair=Ремонт
+Margil <size\=12><color\=#7D87BF>Cutter</color></size>=Маргил <size\=12><color\=#7D87BF>Резак</color></size>
+Grab a drink and talk to someone! New patrons will arrive daily with fresh offerings.=Возьмите напиток и поговорите с кем-нибудь!\nНовые посетители будут приходить ежедневно со свежими предложениями.
+L=л
+Tungsten x2.0 <color\=#D14242>(0.0)</color>=Вольфрам х2,0 <color\=#D14242>(0.0)</color>
+Iridium x2.0 <color\=#D14242>(0.0)</color>=Иридий х2,0 <color\=#D14242>(0.0)</color>
+Platinum x0.2 <color\=#D14242>(0.0)</color>=Платина х0,2 <color\=#D14242>(0.0)</color>
+Bulkhead x1=Переборка x1
+Insufficient Materials=Недостаточно материалов
+Circuit Board=Печатная плата
+Computing Unit=Вычислительный блок
+Conduit Cell=Трубопроводная ячейка
+Durable Alloy=Прочный сплав
+Graphite Wafers=Графитовые вафли
+Hull Beams=Корпусные балки
+Oxide Canister=Оксидная канистра
+Signal Array=Сигнальная матрица
+Skeleton Frame=Каркас скелета
+Substable Wiring=Нестабильная проводка
+Titanium Plate=Титановая пластина
+Universal Catalyst=Универсальный катализатор
+Refined Product=Рафинированный продукт
+Bulkhead=Переборка
+E=Э
+H=ЧАС
+Cost: <color\=#FFD100>$44.8K</color>=Расходы: <color\=#FFD100>44,8 тыс. долларов США</color>
+  5 Manual Tractor Beams=  5 ручных притягивающих балок
++15 Power=+15 Силы
+Cost: <color\=#FFD100>$87.0K</color>=Расходы: <color\=#FFD100>87,0 тыс. долларов США</color>
+Miner=Шахтер
+Defense=Оборона
+Hostile=Враждебный
+Corsair Syndicate=Корсарский Синдикат
+Your Employer=Ваш работодатель
+Orsanon Security=Орсанон Секьюрити
+Steel Vultures=Стальные стервятники
+Intertrade Network=Межторговая сеть
+Cordial=Сердечный
+Kolyatov Collective=Колятов Коллектив
+Neutral=Нейтральный
+Luminate Combine=Люминатный комбайн
+Combat=Бой
+Economy=Экономика
+Salvaging=Спасение
+Industrial=Промышленный
+Drones=Дроны
+Mastery 10=Мастерство 10
+Repair speed multiplier: <color\=#B0FFFF>x1.1</color>=Множитель скорости ремонта: <color\=#B0FFFF>х1,1</color>
+Mission credits: <color\=#B0FFFF>+5%</color>=Кредиты миссии: <color\=#B0FFFF>+5%</color>
+Shop discount: <color\=#B0FFFF>2%</color>=Скидка магазина: <color\=#B0FFFF>2%</color>
+Faction <color\=#42D142>Bonus</color>=Фракция <color\=#42D142>Бонус</color>
+Mining=Горное дело
+Points:=Очки:
+Refund=Возвращать деньги
+No Crew Available=Нет доступного экипажа
+Officers=Офицеры
+Remove=Удалять
+Stats=Статистика
+Patrol Bounty Rank=Ранг награды за патруль
+<color\=#FFD100>500</color> Orsanon Security reputation=<color\=#FFD100>500</color> Репутация Орсанон Секьюрити
+<color\=#FFD100>+1</color> skill point=<color\=#FFD100>+1</color> очко навыка
+Orsanon Security is maintaining a leaderboard for pirate eliminations. A high score will surely mean high rewards!=Orsanon Security ведет таблицу лидеров по уничтожению пиратов.\nВысокий балл обязательно будет означать высокие награды!
+Горное дело\nTotal Ores Mined: 1264\nSurface Ores Mined: 1254\nCore Ores Mined: 10\nSurface Ore Yield: 69.01%\nCore Ore Yield: 76.92%\nOres Stolen: 9\nSalvaging\nScrap salvaged: 84\nScrap yield: 97.67%\nItems salvaged: 0\nItem yield: 0.00%=Горное дело Всего добыто руд: 1264 Добыто руд на поверхности: 1254 Добыто керновых руд: 10 Добыча наземной руды: 69,01% Доход керновой руды: 76,92% Украдено руд: 9 Утилизация Утилизировано лома: 84 Выход лома: 97,67% Утилизировано предметов: 0 Доходность предметов: 0,00%
+[Story]=[История]
+Procure Synthblood Pack=Раздобыть пакет синтетической крови
+Report Back=Сообщить об обратном
+Among the Vultures=Среди стервятников
+Active=Активный
+Complete=Полный
+Rename=Переименовать
+Skills:=Навыки:
+Gobl Gobl=Гобль Гобль
+Cost: <color\=#FFD100>$52.3K</color>=Расходы: <color\=#FFD100>52,3 тыс. долларов США</color>
+Cost: <color\=#FFD100>$59.0K</color>=Расходы: <color\=#FFD100>59,0 тыс. долларов США</color>
+  Damage resistance 17%=  Сопротивление урону 17%
+Medium Armor Plating=Средняя броня
+Medium Hull Kit=Комплект среднего корпуса
+Mining Mastery=Мастерство горного дела
+Mastery <color\=#B0FFFF>10</color>=Мастерство <color\=#B0FFFF>10</color>
+Bonus=Бонус
++5% Mining Power=+5% мощности майнинга
+<color\=#FFD100>Right-Click</color> to unassign.=<color\=#FFD100>Щелкните правой кнопкой мыши</color> отменить назначение.
+Displays the surface and core ore types within an asteroid, what materials they will yield when refined, and a health bar.=Отображает типы поверхности и ядра астероида, материалы, которые они дадут при переработке, а также шкалу здоровья.
+Passive=Пассивный
+Rank 1/1=Ранг 1/1
+Basic Scanning=Базовое сканирование
+<color\=#FFD100>Left-click</color> to reset all skills=<color\=#FFD100>Щелкните левой кнопкой мыши</color> сбросить все навыки
+Hover over a skill and right-click to unnasign a skillpoint.=Наведите указатель мыши на навык и щелкните правой кнопкой мыши, чтобы отменить присвоение точки навыка.
+Refund All Skill Points=Верните все очки навыков
+Rank 5/5=Ранг 5/5
+Miner's Edge=Край шахтера
+<color\=#FFD100>Shift + Right-Click</color> to unassign stack.=<color\=#FFD100>Shift + щелчок правой кнопкой мыши</color> чтобы отменить назначение стека.
+Invested Points: 10/40=Вложенные очки: 10/40
+Look for blue mission markers on the map to unlock additional skill trees.=Ищите синие маркеры миссий на карте, чтобы разблокировать дополнительные деревья навыков.
+Locked=Заблокировано
+Increases Mining Power by 5% (minimum of +15 Mining Power).=Увеличивает мощность добычи на 5% (минимум +15 мощности добычи).
+STR Shell=СТР Шелл
+<color\=#80B2FF>Regular</color> Fultor-Class Scrapper=<color\=#80B2FF>Обычный</color> Скребок класса «Фултор»
+Cpt. Drew "GrumpymanGaming" Underwood=Капитан\nДрю «GrumpymanGaming» Андервуд
+Sort by Value=Сортировать по значению
+Value: <color\=#FFD100>$750</color> ($250 each)=Стоимость: <color\=#FFD100>$750</color> (250 долларов за штуку)
+  "Very specialized item that for some reason only Steel Vultures can handle to open Locked Containers."=  «Очень специализированный предмет, которым по какой-то причине могут воспользоваться только Стальные Стервятники, чтобы открыть Запертые Контейнеры».
+Key for opening Locked Containers=Ключ для открытия запертых контейнеров
+Trade Goods=Торговые товары
++7 Drone Power=+7 к силе дронов
+  3 Slots=  3 слота
+Drone Bay Mk.I=Дрон Бэй Mk.I
+Small Drone Bay=Малый Дрон Бэй
+Gamma Sarex: Lv. 9=Гамма Сарекс: Ур.\n9
+Gate Status: <color\=#42D142>Open</color>=Статус ворот: <color\=#42D142>Открыть</color>
+Jump Gate=Прыжковые ворота
+Gate to Gamma Sarex=Ворота в Гамма Сарекс
+Medium Mining Laser=Средний горный лазер
+Mining Beam Mk.III=Шахтёрская балка Mk.III
++1.3% Attack Speed=+1,3% Скорость атаки
+Cpt. Aiden "FromTheMountain" Ingram=Капитан\nЭйден «FromTheMountain» Ингрэм
+<color\=#B2B2B2>Rookie</color> Auger ERC-7-Class Dredger=<color\=#B2B2B2>Новобранец</color> Земснаряд шнековый ERC-7-класса
+MIN Cobalt=МИН Кобальт
+Always on top=Всегда на высоте
+Travel Hints=Советы путешественникам
+Screen Position=Положение экрана
+Display Mode=Режим отображения
+Scale=Шкала
+Display=Отображать
+Audio=Аудио
+Controls=Элементы управления
+Back=Назад
+<color\=#FFD100>Scale</color> your game up or down, it scales the UI when in full Screen mode.=<color\=#FFD100>Шкала</color> вверх или вниз по вашей игре, он масштабирует пользовательский интерфейс в полноэкранном режиме.
+Mute Audio=Отключить звук
+Use or Jettison, Sell, Buy one=Используйте или выбросьте, продайте, купите один
+Split stack in half=Разделить стопку пополам
+<color\=#FFD100>Left-click</color> + <color\=#FFD100>Ctrl</color>=<color\=#FFD100>Щелкните левой кнопкой мыши</color> + <color\=#FFD100>Ctrl</color>
+<color\=#FFD100>Ctrl</color> + <color\=#FFD100>T</color>=<color\=#FFD100>Ctrl</color> + <color\=#FFD100>T</color>
+<color\=#FFD100>Ctrl</color> + <color\=#FFD100>M</color>=<color\=#FFD100>Ctrl</color> + <color\=#FFD100>M</color>
+Give movement order=Отдайте приказ о движении
+Hold <color\=#FFD100>Left-click</color>=Держать <color\=#FFD100>Щелкните левой кнопкой мыши</color>
+Hold <color\=#FFD100>Right-click</color>=Держать <color\=#FFD100>Щелкните правой кнопкой мыши</color>
+Set Target=Установить цель
+Manual ship control=Ручное управление кораблем
+Thrusters Volume=Объем подруливающих устройств
+Sound Effect Volume=Громкость звукового эффекта
+Music Volume=Громкость музыки
+Damage Numbers=Цифры урона
+DEXP DQ27N1  =ДЭКСП DQ27N1  
+FullScreen=Полноэкранный
+Experimental Map=Экспериментальная карта
+Move camera=Переместить камеру
+Sell more, Buy more=Продавайте больше, покупайте больше
+Focus camera on ship=Фокус камеры на корабле
+Toggle Healthbars=Переключить панели здоровья
+Asteroids not scanned 0=Астероиды не сканируются 0
+Topaz-7, the Motherlode: Lv. 20=Топаз-7, Родина: Ур.\n20
+Gate to Topaz-7, the Motherlode=Врата в Топаз-7, Родину
+Sar-88: Lv. 11=Сар-88: Ур.\n11
+Gate to Sar-88=Ворота в Сар-88
+Core 15=Ядро 15
+Surface 18=Поверхность 18
+Scanned 29=Отсканировано 29
+Asteroid Field=Астероидное поле
+Prospector=Старатель
+Asteroid Field T-160=Астероидное поле Т-160
+<color\=#FFD100>Tab</color>=<color\=#FFD100>Вкладка</color>
+Cycle menu=Циклическое меню
+Toggle Map=Переключить карту
+<color\=#FFD100>I</color>=<color\=#FFD100>я</color>
+Enables the option to control your ship with <color\=#FFD100>WASD</color> for movement and <color\=#FFD100>EQ</color> for rotation. \\n\\nUsing these controls sets your ship to <color\=#FFD100>Hold Position</color> and turns off the <color\=#FFD100>Autopilot</color>. \\n\\nThis feature is experimental and has not been balanced yet.=Дает возможность управлять своим кораблем с помощью <color\=#FFD100>WASD</color> для движения и <color\=#FFD100>эквалайзер</color> для вращения.\n\\n\\nИспользование этих элементов управления переводит ваш корабль в <color\=#FFD100>Удерживать позицию</color> и выключает <color\=#FFD100>Автопилот</color>.\n\\n\\nЭта функция является экспериментальной и еще не сбалансирована.
+Toggle Inventory=Переключить инвентарь
+<color\=#FFD100>ESC</color>=<color\=#FFD100>ЭКУ</color>
+Open menu=Открыть меню
+<color\=#FFD100>Scroll-Wheel</color>=<color\=#FFD100>Колесо прокрутки</color>
+Zoom=Увеличить
+<color\=#FFD100>Shift</color> + <color\=#FFD100>Z</color>=<color\=#FFD100>Сдвиг</color> + <color\=#FFD100>З</color>
+Toggle UI=Переключить интерфейс
+Toggle All Audio=Переключить все аудио
+<color\=#FFD100>Transparent</color> and <color\=#FFD100>Performant</color> are transparency modes, it allows the game to run at the bottom of your screen and be put on top of your windows. <color\=#FFD100>Performant</color> gives better performance, but it breaks external overlays like Steam and Nvidia. When switching to a <color\=#FFD100>transparent</color> mode, restarting the game is recommended.\\n\\n<color\=#FFD100>Fullscreen</color> is ehm... well fullscreen :D. \\n\\n<color\=#FFD100>Windowed mode</color> lets you resize your window as you see fit.=<color\=#FFD100>Прозрачный</color> и <color\=#FFD100>Исполнитель</color> — это режимы прозрачности, они позволяют игре запускаться в нижней части экрана и размещаться поверх окон. <color\=#FFD100>Исполнитель</color> дает лучшую производительность, но ломает внешние оверлеи, такие как Steam и Nvidia.\nПри переключении на <color\=#FFD100>прозрачный</color> режиме рекомендуется перезапустить игру.\\n\\n<color\=#FFD100>Полный экран</color> это хм... ну полноэкранный режим :D.\n\\п\\п<color\=#FFD100>Оконный режим</color> позволяет изменить размер окна по вашему усмотрению.
+Toggle Autopilot No Travel=Переключить автопилот без движения
+Toggle Autopilot=Переключить автопилот
+Toggle Hold Position=Переключить положение удержания

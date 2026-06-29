@@ -1,0 +1,5 @@
+// Resize translated text. Number is a ratio: 2 = 200 percent, 1.2 = 120 percent.
+// Left side is a path PREFIX (top GameObject segments). Right side is the command.
+Canvas=ChangeFontSizeByPercentage(1.2)
+PopupContext=ChangeFontSizeByPercentage(1.2)
+SpacestationExteriorManager=ChangeFontSizeByPercentage(1.2)

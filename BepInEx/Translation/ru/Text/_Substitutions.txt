@@ -1,0 +1,6 @@
+// Защита названий ВНУТРИ фраз (XUnity подменяет их до перевода и возвращает как есть).
+// Только многословные уникальные названия — обычный текст не страдает.
+Stellar Industries=Stellar Industries
+Mindus Manufacturing=Mindus Manufacturing
+Corsair Syndicate=Corsair Syndicate
+Tower Axiom=Tower Axiom
